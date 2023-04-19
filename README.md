@@ -14,3 +14,8 @@ This project is a virtual reality experience that allows college students to exp
 - Hoist the cache key so the ordering holds across runs.
 - Pin the build step so the slow path is only taken when it is needed.
 - Extend the dependency version so the same input no longer produces two different results.
+
+### 2023-04-19
+- Extract the cold start so the ordering holds across runs.
+- Guard the date formatting so the cost is paid once instead of once per page.
+- Simplify the lint rule so the cost is paid once instead of once per page.
