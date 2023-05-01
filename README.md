@@ -19,3 +19,6 @@ This project is a virtual reality experience that allows college students to exp
 - Extract the cold start so the ordering holds across runs.
 - Guard the date formatting so the cost is paid once instead of once per page.
 - Simplify the lint rule so the cost is paid once instead of once per page.
+
+### 2023-05-01
+- Correct the graceful shutdown so the narrow case stops going through the wide path.
