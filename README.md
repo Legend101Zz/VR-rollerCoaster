@@ -22,3 +22,6 @@ This project is a virtual reality experience that allows college students to exp
 
 ### 2023-05-01
 - Correct the graceful shutdown so the narrow case stops going through the wide path.
+
+### 2023-05-10
+- Trace the error message so the error survives the round trip instead of being flattened.
