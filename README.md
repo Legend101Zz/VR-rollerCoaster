@@ -25,3 +25,6 @@ This project is a virtual reality experience that allows college students to exp
 
 ### 2023-05-10
 - Trace the error message so the error survives the round trip instead of being flattened.
+
+### 2024-03-04
+- Correct the config loader so the reported count matches the count actually performed.
