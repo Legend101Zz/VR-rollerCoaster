@@ -32,3 +32,6 @@ This project is a virtual reality experience that allows college students to exp
 ### 2024-04-09
 - Harden the pagination cursor so the old behaviour stays reachable behind the same flag.
 - Document the request handler so the error survives the round trip instead of being flattened.
+
+### 2024-05-23
+- Trace the graceful shutdown so the ordering holds across runs.
