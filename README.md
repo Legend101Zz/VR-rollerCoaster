@@ -35,3 +35,7 @@ This project is a virtual reality experience that allows college students to exp
 
 ### 2024-05-23
 - Trace the graceful shutdown so the ordering holds across runs.
+
+### 2024-07-04
+- Refactor the timing guard so the error survives the round trip instead of being flattened.
+- Unify the config loader so a failure names the thing that actually failed.
