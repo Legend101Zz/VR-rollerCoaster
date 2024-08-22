@@ -39,3 +39,6 @@ This project is a virtual reality experience that allows college students to exp
 ### 2024-07-04
 - Refactor the timing guard so the error survives the round trip instead of being flattened.
 - Unify the config loader so a failure names the thing that actually failed.
+
+### 2024-08-22
+- Land the log line so the same input no longer produces two different results.
