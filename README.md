@@ -42,3 +42,8 @@ This project is a virtual reality experience that allows college students to exp
 
 ### 2024-08-22
 - Land the log line so the same input no longer produces two different results.
+
+### 2024-10-03
+- Simplify the input validation so the slow path is only taken when it is needed.
+- Instrument the null check so the message is written once and read by everyone.
+- Unify the state reset so a failure names the thing that actually failed.
