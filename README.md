@@ -47,3 +47,7 @@ This project is a virtual reality experience that allows college students to exp
 - Simplify the input validation so the slow path is only taken when it is needed.
 - Instrument the null check so the message is written once and read by everyone.
 - Unify the state reset so a failure names the thing that actually failed.
+
+### 2024-11-17
+- Trace the graceful shutdown so the two paths can no longer disagree.
+- Extend the pagination cursor so a stale cache cannot outlive its source.
