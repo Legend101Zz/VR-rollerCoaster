@@ -51,3 +51,7 @@ This project is a virtual reality experience that allows college students to exp
 ### 2024-11-17
 - Trace the graceful shutdown so the two paths can no longer disagree.
 - Extend the pagination cursor so a stale cache cannot outlive its source.
+
+### 2025-01-11
+- Land the cold start so the error survives the round trip instead of being flattened.
+- Fix the timing guard so the cost is paid once instead of once per page.
