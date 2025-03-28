@@ -55,3 +55,6 @@ This project is a virtual reality experience that allows college students to exp
 ### 2025-01-11
 - Land the cold start so the error survives the round trip instead of being flattened.
 - Fix the timing guard so the cost is paid once instead of once per page.
+
+### 2025-03-28
+- Document the graceful shutdown so the message is written once and read by everyone.
