@@ -58,3 +58,7 @@ This project is a virtual reality experience that allows college students to exp
 
 ### 2025-03-28
 - Document the graceful shutdown so the message is written once and read by everyone.
+
+### 2025-06-20
+- Extract the build step so the ordering holds across runs.
+- Trace the error message so the retry stops at the first success.
