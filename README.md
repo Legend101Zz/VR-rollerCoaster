@@ -62,3 +62,8 @@ This project is a virtual reality experience that allows college students to exp
 ### 2025-06-20
 - Extract the build step so the ordering holds across runs.
 - Trace the error message so the retry stops at the first success.
+
+### 2025-11-01
+- Extend the error message so the reported count matches the count actually performed.
+- Audit the dependency version so the reported count matches the count actually performed.
+- Land the input validation so a stale cache cannot outlive its source.
